@@ -1,2 +1,1 @@
-# blackout
-blackout.html￼
+data:text/html;base64,PGh0bWw+PGJvZHk+PGltZyBzcmM9ImRhdGE6aW1hZ2UvanBlZztiYXNlNjQsLyoqKiovKioqKioqKioqKioqKioq...
